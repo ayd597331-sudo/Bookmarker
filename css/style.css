@@ -1,0 +1,45 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.1s;
+}
+.title {
+  height: 30vh;
+  border-bottom: 1px solid rgb(165 155 155 / 40%);
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.title p {
+  font-size: 30px;
+  font-weight: 700;
+}
+.title .icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgba(255, 190, 51);
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 4px rgb(0, 0, 0, 0.2), 0 0 4px rgb(0, 0, 0, 0.2);
+  transition: all 0.5s;
+}
+
+.title .icon {
+  color: #fff;
+  font-size: 35px;
+}
+.title .icon i {
+  transition: 0.5s;
+}
+
+.form {
+  background-color: #c7bebe;
+}

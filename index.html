@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container title my-5">
+        <p class="" id="titleText">Bookmarker</p>
+        <div class="icon"><i id="sun" class="fa-regular fa-sun"></i></div>
+    </div>
+    <div class="form container text-center my-5 p-4">
+        <h1>Bookmark your favorite sites</h1>
+        <label for="name" class="my-3 col-12  text-center font-weight-bold  font-size ">Site Name</label>
+        <input id="name" type="text" placeholder="Site Name" class=" col-12 form-control p-4  " >
+        <label for="url" class=" col-12 my-2 text-center font-weight-bold  font-size ">Site URL</label>
+        <input id="url" type="text" placeholder="Site url" class=" col-12 form-control p-4 " >
+        <p class="my-4 alert alert-danger">this is not url .....</p>
+        <button type="button" id='btn'class="btn btn-info my-3" onclick="getsite()">sumit</button>
+    </div>
+
+    <table class="table container">
+    </table>
+    <script src="js/bootstrap.bundle.min.js"> </script>
+    <script src="js/main.js"> </script>
+</body>
+</html>
